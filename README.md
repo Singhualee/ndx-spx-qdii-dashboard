@@ -75,6 +75,7 @@ docs/
   需求规格说明书.md   口径、接口、验收用例
   修复说明.md         每轮改动与实测记录
 .github/workflows/pages.yml  推送 site/ 到 GitHub Pages
+AGENTS.md        给下次会话/接手者的最小规则文件
 ```
 
 ## 测试
