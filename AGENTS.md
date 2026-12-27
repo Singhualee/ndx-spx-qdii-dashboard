@@ -21,4 +21,4 @@
 
 - 测试 145/145 通过；Pages 由 `.github/workflows/pages.yml` 在 `site/**` 或工作流文件变更时触发（空提交不触发），工作流 `GITHUB_TOKEN` 无权首次创建 Pages 站点，已在仓库 Settings 启用。
 - 桌面浏览器直连东财被拒时顶部出现黄色警告条，净值/区间收益/额度等列会缺值——已知限制，不是 bug。
-- `source/`（原页面对照快照）、`lsjz.json`（临时探测数据）、`.workbuddy/` 不入库。
+- `source/`（原页面对照快照）、`.workbuddy/` 不入库。
