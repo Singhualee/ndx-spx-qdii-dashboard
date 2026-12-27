@@ -1,0 +1,14 @@
+# 内部笔记与工作区数据
+.workbuddy/
+
+# 本地探测产生的临时数据
+lsjz.json
+
+# 对照用的原页面快照（体积大，不随仓库分发）
+source/
+
+# 系统 / 运行时垃圾
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.pyc
