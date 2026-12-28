@@ -5,7 +5,7 @@
 
 ## 怎么跑
 
-- 看页面：浏览器直接打开 `site/index.html`；电脑要看完整数据用 `python tools/serve.py` → <http://127.0.0.1:8765/>（桌面 UA 直连东财被拒 `ErrCode 61136403`，脚本走 `/em` 代理）。
+- 看页面：浏览器直接打开 `site/index.html`；电脑要看完整数据双击根目录 `start_page.bat` 或跑 `python tools/serve.py` → <http://127.0.0.1:8765/>（桌面 UA 直连东财被拒 `ErrCode 61136403`，脚本走 `/em` 代理）。
 - 更新份额：`python tools/fetch_shares.py` → 写 `site/shares.js`（仅标准库）。
 - 测试：`node tests/run_tests.mjs`（145 项，需 Node 22+ 与本机 Edge）；`python tests/test_fetch_shares.py`（13 项）。
 

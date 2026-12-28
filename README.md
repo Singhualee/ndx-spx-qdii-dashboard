@@ -47,7 +47,7 @@
   python tools/serve.py          # 打开 http://127.0.0.1:8765/
   ```
 
-  Windows 也可双击 `tools/start_page.bat`。桌面 Chrome/Edge 直连天天基金接口会被按 UA 拒绝（`ErrCode 61136403`），本脚本会把 `/em/*` 用手机 UA 代理，页面检测到 localhost 自动改走代理。
+  Windows 也可双击项目根目录的 `start_page.bat`（等价于上一条命令）。桌面 Chrome/Edge 直连天天基金接口会被按 UA 拒绝（`ErrCode 61136403`），本脚本会把 `/em/*` 用手机 UA 代理，页面检测到 localhost 自动改走代理。
 - **更新份额数据**：
 
   ```bash
@@ -59,13 +59,14 @@
 ## 目录结构
 
 ```
+start_page.bat  Windows 双击启动本地预览服务（调用 tools/serve.py）
 site/
   index.html      单文件应用（内联 CSS/JS）
   shares.js       ETF 每日份额数据（B 源）
 tools/
   fetch_shares.py 抓取上交所/深交所份额 → shares.js
+  fetch_shares.bat  Windows 双击更新份额
   serve.py        本地预览 + 天天基金手机 UA 代理
-  *.bat           Windows 双击入口
 tests/
   run_tests.mjs   总入口：算法层 + 静态检查 + 无头 Edge 浏览器实测（145 项）
   test_fetch_shares.py  fetch_shares 单元测试（13 项）

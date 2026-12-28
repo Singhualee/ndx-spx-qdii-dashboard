@@ -189,7 +189,7 @@ main{padding:10px 0 0}
   </div>
 </header>
 <div id="lsWarn" class="warn" hidden>本浏览器不允许本地存储，自选和份额累计不可用</div>
-<div id="emWarn" class="warn" hidden>东财数据被当前浏览器限制：电脑请双击 tools\start_page.bat 用本地服务打开；手机不受影响</div>
+<div id="emWarn" class="warn" hidden>东财数据被当前浏览器限制：电脑请双击项目根目录 start_page.bat 用本地服务打开；手机不受影响</div>
 
 <main>
   <!-- 板块 1：主表 -->
@@ -1472,7 +1472,7 @@ main{padding:10px 0 0}
     }).catch(function(){
       S.rank.loading = false;
       S.rank.list = null;
-      S.rank.err = EM_BLOCKED ? "东财接口被当前浏览器限制：电脑请双击 tools\\start_page.bat 打开，手机不受影响" : "数据拉取失败，请检查网络后重试";
+      S.rank.err = EM_BLOCKED ? "东财接口被当前浏览器限制：电脑请双击项目根目录 start_page.bat 打开，手机不受影响" : "数据拉取失败，请检查网络后重试";
       if (S.tab === "rank") renderRank(); else if (S.tab === "arb") renderArb();
     });
   }

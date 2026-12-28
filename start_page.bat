@@ -14,5 +14,5 @@ if not defined PY (
   pause
   exit /b 1
 )
-%PY% serve.py %*
+%PY% tools\serve.py %*
 if errorlevel 1 pause
